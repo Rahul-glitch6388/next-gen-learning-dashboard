@@ -1,0 +1,6 @@
+{
+  "name": "Next-Gen Learning Dashboard",
+  "description": "A dark, futuristic SaaS-style student dashboard highlighting courses, studying streak, studious statistics, and study activities fetched dynamically.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
